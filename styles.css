@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f6f1;
+  color: #333;
+  line-height: 1.6;
+  font-style: italic;
+  font-family: 'Times New Roman', Times, serif;
+  justify-content: center;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(90deg, #ffcc70, #ffdba8);
+  padding: 10px;
+  text-align: center;
+  position: static;
+  top: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  height: auto;
+
+}
+
+header h1 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #444;
+  font-weight: bold;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover {
+  color: #e67300;
+  border-bottom: 2px solid #e67300;
+}
+
+main {
+  padding: 30px 15%;
+}
+
+div {
+  background-color: #fff;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  justify-content: center;
+  align-items: center;
+  place-items: center;
+}
+
+img{
+    justify-content: center;
+    align-items: center;
+    display: auto; 
+    height: 300px;
+    display: block;         
+    margin: 20px auto;      
+    max-width: 60%;         
+    height: auto;           
+    border-radius: 8px;
+
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.galeria img {
+  width: 200px;
+  border: 3px solid #eee;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+footer {
+  background-color: #ffcc70;
+  text-align: center;
+  padding: 12px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 0.9em;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+  position: static;
+}
+
+.container {
+    max-width: 800px;  
+    margin: 40px auto;  
+    padding: 20px;     
+    background: #fff;   
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    text-align: justify; 
+    word-wrap: break-word; 
+}
